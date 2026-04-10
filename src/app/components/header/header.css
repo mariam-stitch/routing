@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+nav {
+    width: 100%;
+    padding: 10px 80px;
+    background-color: rgb(59, 80, 59);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 10px 17px;
+}
+
+.nav-left a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-left a > div {
+    line-height: 0.5;
+    padding-left: 10px;
+    color: #f3dbc4;
+}
+
+.nav-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-left i {
+    margin-left: 20px;
+}
+
+.nav-right a:hover {
+    color: #f3dbc4;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+}
+
+.social-bar {
+    width: 60px;
+    height: 31%;
+    background-color: #a6784c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    margin-top: 250px;
+}
+
+.social-bar a {
+    text-decoration: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.active {
+    background-color: bisque;
+    color: black;
+}

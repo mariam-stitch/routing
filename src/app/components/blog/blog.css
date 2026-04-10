@@ -1,0 +1,68 @@
+.blog-section {
+    margin-top: 200px;
+}
+
+.card-left, .card-right {
+    width: 50%;
+}
+
+.blog-section > div {
+    display: flex;
+    gap: 20px;
+    width: 60%;
+    margin: 0 auto;
+    text-align: left; 
+    margin-bottom: 0px;
+}
+
+.text-top p:hover {
+    color: #a6784c;
+    cursor: pointer;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+}
+
+.card {
+    width: 100%;
+    border: 1px solid lightgray;
+    padding-bottom: 60px;
+    margin-bottom: 20px;
+}
+
+.admin {
+    display: flex;
+    align-items: center;
+    line-height: 0.5;
+    padding: 8px 12px;
+    margin-bottom: 0;
+}
+
+.admin i {
+    font-size: 24px;
+    color: grey;
+    padding-right: 10px;
+}
+
+.text h2 {
+    margin-top: 0;
+    font-size: 20px;
+    padding-left: 12px;
+}
+
+.text p {
+    margin-top: 0;
+    padding-left: 12px;
+    color: #555;
+}
+
+.card img {
+    cursor: pointer;
+}
+
+.text:hover h2, .text:hover p {
+    color: #a6784c;
+    cursor: pointer;
+}

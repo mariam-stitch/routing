@@ -1,0 +1,90 @@
+footer {
+    width: 100%;
+    background-color: rgb(59, 80, 59);
+    margin-top: 40px;
+    padding: 50px;
+    color: white;
+}
+
+.nav-text a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-text a > div {
+    line-height: 0.5;
+    padding-left: 10px;
+}
+
+.nav-text {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.nav-middle {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-middle a, .nav-text a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+form {
+    width: 100%;
+}
+
+.email {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid white;
+    margin-top: 10px;
+    outline: none;
+    color: white;
+}
+
+.email:hover {
+    border-color: #a6784c;
+}
+
+.email:focus {
+    border-color: #a6784c;
+}
+
+.form-bottom {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.form-bottom button {
+    background-color: #a6784c;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+}
+
+.form-bottom button:hover {
+    background-color: white;
+    color: #a6784c;
+    transition-duration: 0.2s;
+}

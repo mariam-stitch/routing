@@ -1,0 +1,205 @@
+.welcome-section {
+    background-image: url("/images/mainphoto.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 120vh;
+    margin-top: 80px;
+}
+
+.welcome-card {
+    width: 220px;
+    height: 280px;
+    background-color: #9c6b3f;
+    margin-top: 65px;
+    position: absolute;
+    top: 40px;
+    left: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.welcome-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.welcome-card h1 {
+    font-size: 36px;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.welcome-card p {
+    font-size: 18px;
+    color: white;
+    margin-top: 0;
+    cursor: pointer;
+}
+
+.post-card {
+    width: 60%;
+    height: 400px;
+    background-color: rgb(59, 80, 59);
+    margin: 0 auto;
+    color: white;
+    padding: 1px 30px;
+    margin-top: -250px;
+    position: relative;
+    z-index: 0;
+}
+
+.post-img {
+    width: 100%;
+    cursor: pointer;
+}
+
+.post {
+    display: flex;
+    gap: 20px;
+}
+
+.post-text {
+    padding: 5px;
+}
+
+.text:hover, .recent h1:hover, .recent i:hover {
+    color: #a6784c;
+    cursor: pointer;
+}
+
+.recent-card {
+    border: 1px solid lightgray;
+}
+
+.text-section {
+    width: 60%;        
+    margin: 0 auto;    
+    text-align: left; 
+    margin-bottom: 30px;
+}
+
+.recent {
+    padding: 20px;
+}
+
+.recent-container {
+    width: 60%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 30px;
+}
+
+.recent-card img, .recent span {
+    cursor: pointer;
+}
+
+.recent-section {
+    margin-top: 70px;
+}
+
+.numbers-section {
+    width: 100%;
+    height: 300px;
+    background-color: #9c6b3f;
+    margin-top: 50px;
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    padding: 50px;
+    color: #f3dbc4;
+    text-align: center;
+    font-size: 20px;
+}
+
+.numbers-section > div p {
+    color: white;
+}
+
+.numbers-section > div h1 {
+    font-size: 54px;
+}
+
+.follow-section {
+    margin-top: 30px;
+}
+
+.follow-section > div {
+    text-align: center;
+}
+
+.follow-text > div a {
+    color: #9c6b3f;
+    text-decoration: none;
+    margin-left: 0;
+    transition-duration: 0.2s;
+    -webkit-transition-duration: 0.2s;
+    -moz-transition-duration: 0.2s;
+    -ms-transition-duration: 0.2s;
+    -o-transition-duration: 0.2s;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.follow-section > div a:hover {
+    color: #f6d6b8;
+    transition-duration: 0.2s;
+}
+
+.follow-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.card {
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-text {
+    position: absolute;
+    inset: 0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    opacity: 0;
+    transition-duration: 0.3s;
+    -webkit-transition-duration: 0.3s;
+    -moz-transition-duration: 0.3s;
+    -ms-transition-duration: 0.3s;
+    -o-transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover .card-text {
+    opacity: 1;
+    background-color: rgba(0,0,0,0.4);
+    transition-duration: 0.3s;
+}
+
+.follow-card {
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
